@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1016644962307",
+    "project_id": "fashion-store-40270",
+    "storage_bucket": "fashion-store-40270.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016644962307:android:756208d7bb6928ec032636",
+        "android_client_info": {
+          "package_name": "com.lulu.fashion"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1016644962307-gfu4okhs62brtle3s80i4fqjoa6dd51v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLyZkdJqg3lL4OZPw4ljazwVvQT1N2MuU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1016644962307-gfu4okhs62brtle3s80i4fqjoa6dd51v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

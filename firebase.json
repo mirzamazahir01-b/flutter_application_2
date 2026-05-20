@@ -1,0 +1,47 @@
+{
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint",
+        "npm --prefix \"$RESOURCE_DIR\" run build"
+      ]
+    }
+  ],
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "fashion-store-40270",
+          "appId": "1:1016644962307:android:756208d7bb6928ec032636",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "fashion-store-40270",
+          "configurations": {
+            "android": "1:1016644962307:android:756208d7bb6928ec032636",
+            "ios": "1:1016644962307:ios:58a89f30a7c6627f032636",
+            "macos": "1:1016644962307:ios:58a89f30a7c6627f032636",
+            "web": "1:1016644962307:web:275478398c20d033032636",
+            "windows": "1:1016644962307:web:a8b77167a5ed0d7e032636"
+          }
+        }
+      }
+    }
+  }
+}
